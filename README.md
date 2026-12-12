@@ -1,21 +1,21 @@
-# 🔐 Arduino Password-Based Door Lock System
+# Arduino Password-Based Door Lock System
 
 A simple, password-protected door locking mechanism built using an **Arduino Uno** and a **12V DC solenoid lock**. Designed as an ideal entry-level electronics project for students, makers, and hobbyists.
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 This project allows users to control a solenoid-based door lock by entering a pre-defined numeric password on a 4x4 matrix keypad. When the correct passcode is entered, the Arduino triggers a relay module to power and unlock the solenoid.
 
-### ✨ Key Features
+### Key Features
 * **Password Protection:** Unlocks only when the correct pre-defined code is entered.
 * **Customizable Passcode:** Easily change the password and code length directly in the Arduino sketch.
 * **Beginner-Friendly:** Uses standard, accessible components and minimal wiring.
 
 ---
 
-## 🛠️ Hardware Requirements
+## Hardware Requirements
 
 | Component | Quantity | Notes |
 | :--- | :---: | :--- |
@@ -28,21 +28,21 @@ This project allows users to control a solenoid-based door lock by entering a pr
 
 ---
 
-## 💻 Software Requirements
+## Software Requirements
 
 * **[Arduino IDE](https://www.arduino.cc/en/software)** — For writing, configuring, and uploading the code.
 * **Keypad Library** — Available directly via the Arduino IDE Library Manager (*Sketch > Include Library > Manage Libraries... > Search for "Keypad"*).
 
 ---
 
-## 🚀 Setup & Usage
+## Setup & Usage
 
 ### 1. Wiring
 * Connect the **4x4 keypad** pins to the Arduino Uno digital pins (typically **pins 13 through 6**).
 * Connect the **relay module** signal pin to the designated output pin on the Arduino.
 * Wire the **12V DC solenoid lock** and **12V external power supply** through the relay's Normally Open (NO) and Common (COM) terminals so the relay safely switches the solenoid's power.
 
-> **⚠️ Safety Note:** Always double-check your 12V power connections before powering on the circuit to avoid damaging the Arduino Uno.
+> **Safety Note:** Always double-check your 12V power connections before powering on the circuit to avoid damaging the Arduino Uno.
 
 ### 2. Configuration
 1. Open the provided `.ino` sketch in the **Arduino IDE**.
@@ -62,7 +62,7 @@ This project allows users to control a solenoid-based door lock by entering a pr
 
 ---
 
-## 📚 References & Acknowledgments
+## References & Acknowledgments
 
 * **Original Tutorial:** Harsh Sharma Technicals
 * **Keypad Library Documentation:** [Arduino Playground - Keypad Library](https://playground.arduino.cc/Code/Keypad/)
